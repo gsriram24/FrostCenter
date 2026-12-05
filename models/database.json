@@ -78,7 +78,8 @@
     },
     "MS-14D2": {
       "group": "G2_0",
-      "name": "Modern 14 B11M"
+      "name": "Modern 14 B11M",
+      "verified": true
     },
     "MS-14D3": {
       "group": "G2_0",
@@ -342,7 +343,8 @@
     },
     "MS-16R4": {
       "group": "G1_7",
-      "name": "GF63 Thin 10SCX(R) / 10SCS(R) / GF63 Thin 9SCSR"
+      "name": "GF63 Thin 10SCX(R) / 10SCS(R) / GF63 Thin 9SCSR",
+      "verified": true
     },
     "MS-16R5": {
       "group": "G1_7",
@@ -350,7 +352,8 @@
     },
     "MS-16R6": {
       "group": "G2_6",
-      "name": "GF63 Thin 11UC / 11SC"
+      "name": "GF63 Thin 11UC / 11SC",
+      "verified": true
     },
     "MS-16R7": {
       "group": "G2_6",
@@ -358,7 +361,8 @@
     },
     "MS-16R8": {
       "group": "G2_6",
-      "name": "Thin GF63 12VE / Thin GF63 12UCX / Thin GF63 12V(E/F) / Thin GF63 12UC / Thin 15 B12UCX / B12VE"
+      "name": "Thin GF63 12VE / Thin GF63 12UCX / Thin GF63 12V(E/F) / Thin GF63 12UC / Thin 15 B12UCX / B12VE",
+      "verified": true
     },
     "MS-16RK": {
       "group": "G2_6",
@@ -414,7 +418,8 @@
     },
     "MS-16W2": {
       "group": "G1_7",
-      "name": "GF65 Thin 10UE"
+      "name": "GF65 Thin 10UE",
+      "verified": true
     },
     "MS-16WK": {
       "group": "G1_8",
@@ -423,6 +428,11 @@
     "MS-1782": {
       "group": "G1_10",
       "name": "GT72 6QE Dominator Pro"
+    },
+    "MS-1795": {
+      "group": "G1_10",
+      "name": "GE72 6QD Apache Pro",
+      "verified": true
     },
     "MS-17E7": {
       "group": "G1_1",
@@ -518,7 +528,8 @@
     },
     "MS-17M1": {
       "group": "G2_1",
-      "name": "Creator 17 B11UE / Stealth GS76 11UG"
+      "name": "Creator 17 B11UE / Stealth GS76 11UG",
+      "verified": true
     },
     "MS-17N1": {
       "group": "G2_10",
@@ -566,7 +577,8 @@
     },
     "MS-182L": {
       "group": "G2_10",
-      "name": "Vector A18 HX A9WHG / New ec version for Vector A18 HX A9WHG"
+      "name": "Vector A18 HX A9WHG / New ec version for Vector A18 HX A9WHG",
+      "verified": true
     }
   },
   "default_fan_curves": {

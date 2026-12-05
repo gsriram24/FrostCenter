@@ -35,6 +35,35 @@ Dark-themed GTK3 app with real-time temperature graphs, interactive fan curve ed
 
 ## Installation
 
+### Option 1: Native Packages (Recommended)
+
+Download the latest release package for your distribution from the [GitHub Releases](https://github.com/gsriram24/FrostCenter/releases) page:
+
+- **Debian / Ubuntu / Pop!_OS:**
+  ```bash
+  sudo apt install ./frostcenter_*_all.deb
+  ```
+- **Fedora / RHEL / openSUSE:**
+  ```bash
+  sudo dnf install ./frostcenter-*.noarch.rpm
+  ```
+- **Arch Linux / Manjaro / EndeavourOS:**
+  ```bash
+  # Native PKGBUILD installation:
+  git clone https://github.com/gsriram24/FrostCenter.git
+  cd FrostCenter/packaging/arch && makepkg -si
+  ```
+  *(AUR package submission pending upstream Arch registration reopening)*
+- **Bazzite / SteamOS / Universal:**
+  Download `frostcenter-*.tar.gz`, extract, and run:
+  ```bash
+  tar -xzf frostcenter-*.tar.gz
+  cd frostcenter-*
+  ./install.sh
+  ```
+
+### Option 2: From Source
+
 ```bash
 git clone https://github.com/gsriram24/FrostCenter.git
 cd FrostCenter
@@ -42,7 +71,7 @@ chmod +x install.sh
 ./install.sh
 ```
 
-The installer checks dependencies and copies files to `~/.local/share/ofc/`. It creates a `frost` launcher in `~/.local/bin/`.
+The installer verifies dependencies and copies files to `~/.local/share/ofc/`, creating a `frost` launcher in `~/.local/bin/` and a desktop entry with PolicyKit GUI privilege escalation.
 
 ### Installing dependencies
 
@@ -52,7 +81,7 @@ If PyGObject/GTK3 isn't installed:
 |--------|----------------|
 | Fedora | `sudo dnf install python3-gobject gtk3` |
 | Bazzite/Immutable | `rpm-ostree install python3-gobject gtk3` then reboot |
-| Ubuntu/Debian | `sudo apt install python3-gi gir1.2-gtk-3.0` |
+| Ubuntu/Debian | `sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-3.0` |
 | Arch | `sudo pacman -S python-gobject gtk3` |
 
 > [!TIP]
@@ -145,11 +174,18 @@ ui/
 
 ## Tested On
 
-| Device | OS | Status |
-|--------|----|--------|
-| MSI GF65 Thin 10UE (MS-16W2) | Bazzite 6.17.7 (Fedora Atomic) | Working |
+| Device | Board | OS | Status | Verified By |
+|--------|-------|----|--------|-------------|
+| MSI GF65 Thin 10UE | `MS-16W2` | Bazzite 6.17.7 (Fedora Atomic) | Working | @gsriram24 |
+| MSI Modern 14 B11SBU | `MS-14D2` | Bazzite 44 (KDE Plasma 6) | Working | @Acintya-J ([#3](https://github.com/gsriram24/FrostCenter/issues/3)) |
+| MSI Thin GF63 | `MS-16R8` | Ubuntu 26.04 | Working | @Leotruccc ([#8](https://github.com/gsriram24/FrostCenter/issues/8)) |
+| MSI Raider A18 HX A9W | `MS-182L` | Debian 13 (XanMod 7.0) | Working | @dye025 ([#11](https://github.com/gsriram24/FrostCenter/issues/11)) |
+| MSI GE72 6QD Apache Pro | `MS-1795` | Ubuntu 26.04 LTS | Working | @DuskVHyde77 ([#7](https://github.com/gsriram24/FrostCenter/issues/7)) |
+| MSI GF63 Thin 9SCSR | `MS-16R4` | Fedora 44 (KDE Plasma) | Working | @shishantbiswas ([#20](https://github.com/gsriram24/FrostCenter/issues/20)) |
+| MSI Creator 17 B11UE | `MS-17M1` | EndeavourOS | Working (EC firmware v319+) | @verkstaden-one ([#22](https://github.com/gsriram24/FrostCenter/issues/22)) |
+| MSI GF63 Thin 11UC | `MS-16R6` | Kali Linux (XFCE) | Working (Cooler Boost unconfirmed) | @Tropico-23 ([#21](https://github.com/gsriram24/FrostCenter/issues/21)) |
 
-If you've tested FrostCenter on your setup, feel free to open a PR adding your device to this table.
+If you've tested FrostCenter on your setup, feel free to open an issue or PR adding your device to this table.
 
 ## Disclaimer
 
