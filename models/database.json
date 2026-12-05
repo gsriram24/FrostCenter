@@ -436,7 +436,8 @@
     },
     "MS-179B": {
       "group": "G1_10",
-      "name": "GE72VR 7RF Apache Pro / GP72MVR 7RFX Leopard Pro"
+      "name": "GE72VR 7RF Apache Pro / GP72MVR 7RFX Leopard Pro",
+      "verified": true
     },
     "MS-17E7": {
       "group": "G1_1",

@@ -185,6 +185,7 @@ ui/
 | MSI Creator 17 B11UE | `MS-17M1` | EndeavourOS | Working (EC firmware v319+) | @verkstaden-one ([#22](https://github.com/gsriram24/FrostCenter/issues/22)) |
 | MSI GF63 Thin 11UC | `MS-16R6` | Kali Linux (XFCE) | Working (Cooler Boost unconfirmed) | @Tropico-23 ([#21](https://github.com/gsriram24/FrostCenter/issues/21)) |
 | MSI GE75 Raider 10SGS | `MS-17E9` | Bazzite 44 Nvidia Edition | Working (Advanced profile confirmed, Cooler Boost unconfirmed) | @Fallenstard ([#12](https://github.com/gsriram24/FrostCenter/issues/12#issuecomment-7021925706)) |
+| MSI GP72MVR 7RFX Leopard Pro | `MS-179B` | Arch Linux (Hyprland) | Working (Advanced fan curves and Cooler Boost confirmed, launch workaround required) | @Whosdeez ([#24](https://github.com/gsriram24/FrostCenter/pull/24#issuecomment-6979147170)) |
 
 If you've tested FrostCenter on your setup, feel free to open an issue or PR adding your device to this table.
 
