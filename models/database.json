@@ -444,7 +444,8 @@
     },
     "MS-17E9": {
       "group": "G1_1",
-      "name": "GE75 Raider 10SE / 10SF / 10SFS / 10SGS"
+      "name": "GE75 Raider 10SE / 10SF / 10SFS / 10SGS",
+      "verified": true
     },
     "MS-17F2": {
       "group": "G1_1",
